@@ -40,6 +40,12 @@ You can read about installation on their [download page](https://graphviz.org/do
 
 The two (this, and the Python module) are really optional requirement; if you only care about getting your code to compile, you may skip them.
 
+## arduino-cli
+
+You may use the [quickstart script](./Quickstart guide.md) to get started easily.
+This tool uses `arduino-cli` to inherit from your default Arduino installation.
+Learn how to install it [here](https://arduino.github.io/arduino-cli/0.21/installation/).
+
 ## Compiler
 
 As with Arduino IDE, there is nothing to do here! The compiler (`arm-none-eabi-g++` *et al.*) will be downloaded when you first run CMake, in a separate folder along `Arduino_Core_STM32/`.
