@@ -32,7 +32,7 @@ Past the initial setup, when rebuilding, only the last step is necessary; if CMa
 
 # Quickstart script
 
-We provide a "quickstart script" [here](../blob/cmake_dev/scripts/cmake_easy_setup.py).
+We provide a "quickstart script" [here](../blob/cmake_dev/cmake/scripts/cmake_easy_setup.py).
 This Python script uses jinja and arduino-cli to generate a CMakeLists.txt for you to get started more easily.
 
 This script can be used in two ways:
