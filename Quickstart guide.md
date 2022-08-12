@@ -1,9 +1,9 @@
 The goal of this page is to provide instructions to get a simple sketch to compile using CMake.
-Be sure to read [Setup](./Setup.md) through first!
+Be sure to read [Setup](./Setup) through first!
 
 # Using CMake
 
-The page [Introduction to CMake](./Introduction%20to%20CMake.md) covers much more than this section.
+The page [Introduction to CMake](./Introduction-to-CMake) covers much more than this section.
 You are advised to read it if you want to write a more complex build description.
 
 Briefly, CMake is a meta build system: it generates configuration files for an actual build system to use.
@@ -14,7 +14,7 @@ IDEs also often support doing (part of) this process for you, either natively or
 The building process can be described as follows:
 1. Write a CMake configuration file, always called `CMakeLists.txt`, at the root of your project (sketch).
    This file is written using CMake's own build description language.
-   In our case, it should also follow a (quite rigid) template, as illustrated in [this repository](https://github.com/massonal/STM32CMake_workspace).
+   In our case, it should also follow a (quite rigid) template, as illustrated in this repository: [https://github.com/stm32duino/CMake_workspace](https://github.com/stm32duino/CMake_workspace).
    Alternatively, please read below about the script to help generate it.
 1. "Configure step": Have CMake generate the secondary tool's build files, in a dedicated folder at the root of the project ("out-of-source build").
    This is usually "source_folder/build".
@@ -63,9 +63,9 @@ optional arguments:
 # Further readings
 
 ## In this wiki
-- [Introduction to CMake](./Introduction%20to20CMake.md)
-- [Functions reference](./Functions%20reference.md)
-- [Arduino (in)compatibility](./Arduino%20%28in%29compatibility.md)
+- [Introduction to CMake](./Introduction-to-CMake)
+- [Functions reference](./Functions-reference)
+- [Arduino (in)compatibility](./Arduino-%28in%29compatibility)
 
 ## External links
 - CMake [User Interaction Guide](https://cmake.org/cmake/help/v3.21/guide/user-interaction/index.html)

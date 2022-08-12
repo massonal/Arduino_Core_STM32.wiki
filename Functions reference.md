@@ -6,7 +6,7 @@ It would be a good idea to add this folder to the "CMake search path" in your pr
 ```cmake
 list(APPEND CMAKE_MODULE_PATH ${CORE_PATH}/cmake)
 ```
-(done by default in the [quickstart template](./Quickstart%20guide.md#Quickstart%20script).)
+(done by default in the [quickstart template](./Quickstart-guide#Quickstart-script).)
 
 All the functions are defined in a CMake module of the same name. Therefore, you have to include said module before calling the function:
 
@@ -15,7 +15,7 @@ include(foo)
 foo()
 ```
 
-(Of course, this does _not_ apply to the CMake built-in functions as described in [Introduction to CMake](./Introduction%20to%20CMake.md#CMake%20language). These can be called directly.)
+(Of course, this does _not_ apply to the CMake built-in functions as described in [Introduction to CMake](./Introduction-to-CMake#CMake-language). These can be called directly.)
 
 # Functions emulating the Arduino behavior
 

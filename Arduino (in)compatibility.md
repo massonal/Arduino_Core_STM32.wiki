@@ -6,7 +6,7 @@ This page lists all such known deviations.
 # Source files
 
 Arduino IDE dynamically discovers all the source files of the sketch when rebuilding.
-On the other hand, with the CMake tools, there is a hard-coded list of files to update manually (cf. [`build_sketch()`](./Functions%20reference.md#build_sketch).).
+On the other hand, with the CMake tools, there is a hard-coded list of files to update manually (cf. [`build_sketch()`](./Functions-reference#build_sketch).).
 
 This comes from the different levels at which the tools operate: Arduino IDE behaves as a build system, while CMake is a _meta_ build system.
 This means that, while CMake can discover all the source files when it is manually invoked,
@@ -31,7 +31,7 @@ of the code.
 
 Arduino IDE comes with a full library management suite, to download and update third-pary libraries as needed.
 This is out of the scope of the CMake tool; users have to download and manage their libraries externally.
-It is, however, possible to reuse the libraries installed by `arduino-cli`, e.g., by using the [quickstart script](./Quickstart%20guide.md#Quickstart%20script).
+It is, however, possible to reuse the libraries installed by `arduino-cli`, e.g., by using the [quickstart script](./Quickstart-guide#Quickstart%20script).
 
 Second item, Arduino IDE discovers at compile-time what libraries the sketch needs.
 This is done by catching GCC errors during the preprocessing stage, and fuzzy matching the missing `#include` with all the available libraries,
@@ -39,7 +39,7 @@ as described in [their documentation](https://arduino.github.io/arduino-cli/0.21
 
 CMake does not have access to all these data _at configure-time_; also, it does not model the preprocessing at all.
 This means the dependency resolution process, if implemented, would have been awkward and fragile.
-This is why another solution has been preferred: to have the user fill in all the dependencies manually (cf. the `DEPENDS` keyword in several functions in [Functions reference](./Functions%20reference.md).)
+This is why another solution has been preferred: to have the user fill in all the dependencies manually (cf. the `DEPENDS` keyword in several functions in [Functions reference](./Functions-reference).)
 
 
 # Upload, serial monitor, debugger

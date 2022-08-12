@@ -39,7 +39,7 @@ ninja # if you are using `ninja`
 The syntax of the CMake language is very simple: the only statement is the function call, the only value type is the string.
 You may want to read [the CMake tutorial](https://cmake.org/cmake/help/latest/guide/tutorial/index.html) to get a comprehensive overview of the features CMake offers.
 
-For a detailed list of the functions this project provides, please refer to [Functions reference](./Functions%20reference.md).
+For a detailed list of the functions this project provides, please refer to [Functions reference](./Functions-reference).
 Below is an introduction to general-purpose CMake; most of it is abstracted away in said funtions.
 
 Here are some key points about the structure of a `CMakeLists.txt` (Also read [the documentation](https://cmake.org/cmake/help/latest/manual/cmake-buildsystem.7.html)):
@@ -63,7 +63,7 @@ Here are some key points about the structure of a `CMakeLists.txt` (Also read [t
 
   - [compiler definitions](https://cmake.org/cmake/help/latest/command/target_compile_definitions.html) (e.g., `-Dxxx` flags for GCC)
   - [`#include` search paths](https://cmake.org/cmake/help/latest/command/target_include_directories.html) (e.g., `-Ixxx` flags for GCC)
-  - [compiler options](target_compile_options) (generic compiler flags: warnings, optimizations, ...)
+  - [compiler options](https://cmake.org/cmake/help/latest/command/target_compile_options.html) (generic compiler flags: warnings, optimizations, ...)
   - [linker options](https://cmake.org/cmake/help/latest/command/target_link_options.html) (`-Wl,xxx` for GCC)
   - [link search paths](https://cmake.org/cmake/help/latest/command/target_link_directories.html) (`-Lxxx` for gcc)
   - [dependencies](https://cmake.org/cmake/help/latest/command/target_link_libraries.html) (`-lxxx` for GCC)
