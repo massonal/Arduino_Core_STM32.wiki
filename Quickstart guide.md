@@ -60,13 +60,13 @@ optional arguments:
                         output a file (CMake) filled given a sketch folder
 ```
 
+__Notice:__ This script is really only meant to get started on a simple project with few dependencies (e.g., Blink...).
+For more complex projects that use libraries, the generated CMakeLists.txt should be proofread
+to fill in the dependency relationships between (the sketch and) the libraries.
+
 # Further readings
 
 ## In this wiki
 - [Introduction to CMake](./Introduction-to-CMake)
 - [Functions reference](./Functions-reference)
 - [Arduino (in)compatibility](./Arduino-%28in%29compatibility)
-
-## External links
-- CMake [User Interaction Guide](https://cmake.org/cmake/help/v3.21/guide/user-interaction/index.html)
-- [CMake tutorial](https://cmake.org/cmake/help/latest/guide/tutorial/index.html)

@@ -71,3 +71,20 @@ Here are some key points about the structure of a `CMakeLists.txt` (Also read [t
   These commands make use of the `PUBLIC`, `INTERFACE` or `PRIVATE` keywords.
   - `PUBLIC` and `INTERFACE` will apply the setting to all the dependers of the target in question;
   - `INTERFACE` and `PRIVATE` also apply the setting to the target itself.
+
+# Further readings
+
+# Official from Kitware (CMake doc)
+
+- CMake [User Interaction Guide](https://cmake.org/cmake/help/v3.21/guide/user-interaction/index.html)
+- [CMake tutorial](https://cmake.org/cmake/help/latest/guide/tutorial/index.html)
+- [Convertinh existing systems to CMake](https://cmake.org/cmake/help/book/mastering-cmake/chapter/Converting%20Existing%20Systems%20To%20CMake.html)
+
+# Third-party
+
+The links below are not endorsed by STMicroelectonics nor Kitware, but have proven useful in practice for users learning to use CMake "sanely".
+
+- [An Introduction to Modern CMake](https://cliutils.gitlab.io/modern-cmake/)
+- [C++: Compiling, Linking, and CMake](https://courses.grainger.illinois.edu/cs126/sp2020/notes/cmake/)
+- [CMake Part 1 – The Dark Arts](https://blog.feabhas.com/2021/07/cmake-part-1-the-dark-arts/), [Part 2 – Release and Debug builds](https://blog.feabhas.com/2021/07/cmake-part-2-release-and-debug-builds/), [Part 3 – Source File Organisation](https://blog.feabhas.com/2021/08/cmake-part-3-source-file-organisation/)
+- [How to Use CMake Without the Agonizing Pain - Part 1](https://alexreinking.com/blog/how-to-use-cmake-without-the-agonizing-pain-part-1.html), [Part 2](https://alexreinking.com/blog/how-to-use-cmake-without-the-agonizing-pain-part-2.html)
