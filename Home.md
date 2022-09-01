@@ -1,5 +1,15 @@
 Welcome to the CMake port of Arduino_Core_STM32!
 
+
+-------------------
+
+Warning: This wiki has been moved and is now obsolete
+=====================================================
+
+A more current version can be found at [[https://github.com/stm32duino/wiki/wiki/CMake_presentation]]
+
+-------------------
+
 The goal of this repository is to let users build Arduino sketches for STM32 boards, without using neither Arduino IDE nor `arduino-cli`.
 Advantages of this approach include:
 - faster build time (about -50%, tested on Windows 10 and Ubuntu20.04);
